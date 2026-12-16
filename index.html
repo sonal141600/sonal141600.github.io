@@ -298,6 +298,41 @@ footer .mono{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
             <ul class="tags"><li>Precision design</li><li>Al 7075 / 6061</li><li>Lead screw drive</li><li>Engineering drawings</li></ul>
           </div>
         </article>
+
+        <article class="sheet">
+          <figure class="contain"><img src="ame563-column-fea.jpg" alt="Simcenter Nastran results for the final column at 100 lbf: displacement on the left, von Mises stress on the right, with deformation in the honeycomb crumple sections"></figure>
+          <div class="body">
+            <div class="meta"><span class="mono">AME 563 · USC · Fall 2026</span><span class="mono">NX + Nastran FEA</span></div>
+            <h3>Additively Manufactured Compression Column</h3>
+            <p>Final project for AME 563 (Computational Design of Machine Components, Prof. Bo Jin) with a four-person team. A 34 in column, 3D printed in six parts and joined with no glue or fasteners, had to carry 30 lbf, crush in a controlled way down to 28 in, then hold 100 lbf.</p>
+            <p>I set up and ran the static and buckling FEA in Simcenter Nastran. The first honeycomb crumple zone buckled at about 16 lbf, so I redesigned it with thicker walls, smaller cells and an internal stop tube that locks the column at 28.15 in. The final design first buckles at about 67 lbf, 2.2 times the requirement.</p>
+            <dl class="specs">
+              <div><dt>First buckling</dt><dd>16 → 67 lbf</dd></div>
+              <div><dt>Deflection</dt><dd>0.60 → 0.16 in</dd></div>
+              <div><dt>Predicted at 28 in</dt><dd>≈ 500 lbf</dd></div>
+            </dl>
+            <ul class="tags"><li>Siemens NX</li><li>Simcenter Nastran</li><li>Linear buckling</li><li>FDM · PETG</li></ul>
+            <a class="ext" href="AME563_Compression_Column_Report.pdf" target="_blank" rel="noopener">Read the full report (PDF) ↗</a>
+          </div>
+        </article>
+
+        <article class="sheet">
+          <figure class="contain top"><img src="ise521-dashboard.jpg" alt="Tableau Executive Overview page with KPI tiles, monthly sessions and conversion, and conversion by traffic source and engagement level"></figure>
+          <div class="body">
+            <div class="meta"><span class="mono">ISE 521 · USC · Fall 2026</span><span class="mono">Tableau + statistics</span></div>
+            <h3>Which Shopping Sessions End in a Purchase?</h3>
+            <p>Final project for ISE 521 with a four-person team: 12,330 sessions from the UCI Online Shoppers dataset, ten hypothesis tests, and a three-page Tableau dashboard for an e-commerce operations manager.</p>
+            <p>As Dashboard Integration Lead, I merged the three pages into one workbook, unified sizes, colors and number formats, added global Month and Visitor Type filters and page-to-page navigation, and published it to Tableau Public. I also assembled the final report.</p>
+            <dl class="specs">
+              <div><dt>Sessions</dt><dd>12,330</dd></div>
+              <div><dt>Conversion</dt><dd>15.47%</dd></div>
+              <div><dt>Tests</dt><dd>10, Holm</dd></div>
+            </dl>
+            <ul class="tags"><li>Tableau</li><li>Python · pandas</li><li>Hypothesis testing</li><li>Dashboard design</li></ul>
+            <a class="ext" href="https://public.tableau.com/app/profile/sonal.garg6697/viz/ISE521_Team7_Dashboard/Page1_Overview" target="_blank" rel="noopener">Open the live dashboard ↗</a>
+            <a class="ext" href="ISE521_Shopper_Conversion_Report.pdf" target="_blank" rel="noopener">Read the full report (PDF) ↗</a>
+          </div>
+        </article>
       </div>
 
       <div class="sec-head inprog">
